@@ -62,4 +62,4 @@ Contributions and forks welcome — open an issue or PR.
 
 ## License
 
-MIT © Komal Arya
+MIT © Kamlesh Kasambe
