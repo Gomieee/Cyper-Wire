@@ -23,4 +23,4 @@ Then open [http://localhost:3000](http://localhost:3000)
 ---
 
 **License**: MIT  
-**Author**: Komal Arya
+**Author**: Kamlesh Kasambe
