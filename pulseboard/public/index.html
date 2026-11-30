@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseBoard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚡ PulseBoard</h1>
+    <p class="subtitle">Self-hosted uptime &amp; productivity pulse dashboard</p>
+  </header>
+
+  <main>
+    <section class="add-target">
+      <form id="add-form">
+        <input type="text" id="name" placeholder="Name (optional)" />
+        <input type="url" id="url" placeholder="https://example.com" required />
+        <button type="submit">Add Monitor</button>
+      </form>
+    </section>
+
+    <section id="cards"></section>
+  </main>
+
+  <footer>
+    <p>MIT Licensed — built for people who like clean dashboards.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
